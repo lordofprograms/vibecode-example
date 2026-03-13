@@ -5,7 +5,7 @@ from tkinter import ttk, filedialog
 from pathlib import Path
 from typing import List
 
-from .core import DirectoryEntry, DirectoryListingResult, list_directory
+from core import DirectoryEntry, DirectoryListingResult, list_directory
 
 
 class FileManagerApp:
